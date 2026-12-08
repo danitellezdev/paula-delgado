@@ -1,0 +1,36 @@
+:root {
+  --paper: #f3eee7;
+  --sand: #e8ded2;
+  --ink: #332923;
+  --ink-soft: #66574d;
+  --brown: #765a49;
+  --burgundy: #783f45;
+  --line: rgba(74, 54, 43, 0.2);
+  --sans: 'Jost', 'Century Gothic', Futura, Arial, sans-serif;
+
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+html {
+  scroll-behavior: smooth;
+}
