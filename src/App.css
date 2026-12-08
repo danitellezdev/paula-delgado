@@ -190,16 +190,21 @@
   text-transform: uppercase;
 }
 
-.about {
+.about,
+.projects {
   padding: clamp(72px, 11vw, 148px) max(48px, calc((100% - 1320px) / 2));
   display: grid;
   grid-template-columns: 0.7fr 1fr;
   align-items: start;
   gap: clamp(48px, 11vw, 170px);
+}
+
+.about {
   background: var(--sand);
 }
 
-.about__label {
+.about__label,
+.projects__label {
   display: flex;
   align-items: center;
   gap: 16px;
@@ -209,7 +214,8 @@
   text-transform: uppercase;
 }
 
-.about__label span {
+.about__label span,
+.projects__label span {
   color: var(--brown);
   font-family: var(--sans);
   font-size: 16px;
@@ -217,11 +223,13 @@
   letter-spacing: 0;
 }
 
-.about__copy {
+.about__content,
+.projects__content {
   max-width: 650px;
 }
 
-.about h2 {
+.about h2,
+.projects h2 {
   margin: -0.16em 0 27px;
   color: var(--ink);
   font-family: var(--sans);
@@ -241,6 +249,23 @@
 
 .about p + p {
   margin-top: 1.25em;
+}
+
+.projects__placeholder {
+  min-height: 220px;
+  padding: 32px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  background: var(--sand);
+}
+
+.projects__placeholder p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: clamp(15px, 1.5vw, 18px);
+  line-height: 1.8;
+  text-align: center;
 }
 
 @media (max-width: 760px) {
@@ -297,13 +322,15 @@
     font-size: clamp(120px, 34vw, 170px);
   }
 
-  .about {
+  .about,
+  .projects {
     padding: 72px 24px 84px;
     grid-template-columns: 1fr;
     gap: 44px;
   }
 
-  .about h2 {
+  .about h2,
+  .projects h2 {
     font-size: clamp(40px, 11vw, 58px);
   }
 }
